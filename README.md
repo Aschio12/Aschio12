@@ -3,12 +3,12 @@
 # 👋 Hi there! I'm Aschalew  👨‍💻    
  
 <h3 align="center">   
-💻 Experienced Software Engineer | 🤖 AI Engineer | 📱 Full-Stack Developer  | 🏆  Competitive  Programmer    
+💻 Experienced Software Engineer | 🤖 AI Engineer | 🚀 AI-Powered Product Developer    
 </h3> 
    
 <br> 
  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=💻+Experienced+Software+Engineer;📱+Cross-Platform+Mobile+Developer;🤖+Human+Developer+%26+Applied+AI+Explorer;🏆+Over+650+DSA+Problems+Solved;🚀+Building+Next-Gen+Digital+Solutions)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=💻+Experienced+Software+Engineer;📱+Cross-Platform+Mobile+Developer;🤖+Human+Developer+%26+Applied+AI+Explorer;🏆+Over+700%2B+DSA+Problems+Solved;🚀+Building+Next-Gen+Digital+Solutions)](https://git.io/typing-svg)
 
 </div>
 
@@ -24,7 +24,7 @@
 
 **🤖 Applied AI Explorer** — a human developer actively diving into **machine learning implementation** and exploring cutting-edge AI
 
-**🏆 Competitive Programmer** trained at **Africa to Silicon Valley (A2SV)**, having mastered Data Structures & Algorithms with **600+ complex problems solved**
+**🏆 Competitive Programmer** trained at **Africa to Silicon Valley (A2SV)**, having mastered Data Structures & Algorithms with **700+ complex problems solved**
 
 <br>
 
@@ -86,7 +86,6 @@
 
 <!-- Stats Row -->
 <div>
-  <img loading="lazy" src="https://github-readme-stats.vercel.app/api?username=Aschio12&show_icons=true&count_private=true&theme=tokyonight&hide_border=false" alt="GitHub Stats" height="180"/>
   <img loading="lazy" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aschio12&layout=compact&langs_count=8&theme=tokyonight&hide_border=false" alt="Top Languages" height="180"/>
 </div>
 
